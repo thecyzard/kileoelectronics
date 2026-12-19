@@ -578,6 +578,27 @@ select option:focus,
 @media(max-width:560px){#kileoAdmin .existing-media-grid{grid-template-columns:1fr}#kileoAdmin .existing-media-thumb{height:190px}}
 </style>
 
+<style id="kileo34-appointment-field-alignment-fix">
+/* Keep the native segmented time picker, aligned exactly with the date control. */
+.quote-panel .field input[name="appointmentDate"],
+.quote-panel .field input[name="appointmentTime"]{
+  display:block;
+  box-sizing:border-box;
+  width:100%;
+  height:42px;
+  min-height:42px;
+  max-height:42px;
+  padding:0 12px;
+  font-size:12px;
+  line-height:normal;
+  vertical-align:middle;
+}
+.quote-panel .formgrid > .field:has(input[name="appointmentDate"]),
+.quote-panel .formgrid > .field:has(input[name="appointmentTime"]){
+  min-width:0;
+  align-self:stretch;
+}
+</style>
 </head>
 <body>
 <header class="header"><div class="wrap headinner"><a class="brand" href="/" aria-label="Kileo Electrical Services home"><svg class="brandmark" viewBox="0 0 54 62" aria-hidden="true"><path class="brand-letter" d="M8 5h12v20L39 5h14L31 29l22 28H38L20 35v22H8z" fill="currentColor"/><path class="lightning" d="M31 3 16 31h12l-5 28 18-34H29z" fill="#ff8a24" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="brandtext"><strong>KILEO</strong><small>ELECTRICAL SERVICES</small></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><nav id="mainNav"><a class="active" href="/#home">Home</a><a href="/#about">About Us</a><a href="/#services">Our Services</a><a href="/#why">Why Choose Us</a><a href="/#projects">Showcase</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a></nav><button class="theme-toggle" type="button" aria-label="Theme: system" title="Theme: system" data-theme-mode="system"><svg class="theme-icon theme-system-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 8h10"/></svg><svg class="theme-icon theme-sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="theme-icon theme-moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"/></svg></button></div></header>
