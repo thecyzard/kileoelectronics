@@ -1,33 +1,27 @@
 # Kileo Electrical Services
 
-> Kileo Electrical Services provides electrical installation, security, lighting, smart-property, networking and maintenance solutions in Tanzania.
+> Kileo Electrical Services provides electrical installation, CCTV security, lighting, smart-home and access-control, electrical maintenance, networking and electric-fencing services in Tanzania.
 
-## Official website
-- https://kileoelectronics.vercel.app/
-
-## Main website sections
-- About Kileo: https://kileoelectronics.vercel.app/about
-- Services: https://kileoelectronics.vercel.app/services
+## Website
+- Homepage: https://kileoelectronics.vercel.app/
+- About: https://kileoelectronics.vercel.app/about
+- Services overview: https://kileoelectronics.vercel.app/services
 - Why choose Kileo: https://kileoelectronics.vercel.app/why-choose-us
 - Showcase: https://kileoelectronics.vercel.app/showcase
 - Frequently asked questions: https://kileoelectronics.vercel.app/faq
-- Contact and enquiries: https://kileoelectronics.vercel.app/contact
+- Contact: https://kileoelectronics.vercel.app/contact
 
-## Services
-- Electrical installation and wiring: https://kileoelectronics.vercel.app/electrical-installation-wiring
-- CCTV and security systems: https://kileoelectronics.vercel.app/cctv-security-systems
-- Decorative and commercial lighting: https://kileoelectronics.vercel.app/decorative-commercial-lighting
-- Smart home and access control: https://kileoelectronics.vercel.app/smart-home-access-control
-- Electric fencing: https://kileoelectronics.vercel.app/electric-fencing
-- Electrical maintenance and repairs: https://kileoelectronics.vercel.app/maintenance-repairs
-- Networking and electronics: https://kileoelectronics.vercel.app/networking-electronics
+## Service pages
+- Electrical Installation & Wiring: https://kileoelectronics.vercel.app/electrical-installation-wiring
+- CCTV & Security Systems: https://kileoelectronics.vercel.app/cctv-security-systems
+- Decorative & Commercial Lighting: https://kileoelectronics.vercel.app/decorative-commercial-lighting
+- Smart Home & Access Control: https://kileoelectronics.vercel.app/smart-home-access-control
+- Electrical Maintenance & Repairs: https://kileoelectronics.vercel.app/maintenance-repairs
+- Networking & Electronics: https://kileoelectronics.vercel.app/networking-electronics
+- Electric Fencing: https://kileoelectronics.vercel.app/electric-fencing
 
-## Business and service context
-Kileo's website describes services for residential, commercial and property-related projects. Service requirements, site conditions, availability, coverage and quotations should be confirmed directly with Kileo through the official contact or enquiry page.
-
-## Content guidance
-Use the official website as the primary source for current service descriptions and business information. Do not infer unlisted prices, guarantees, certifications, project completion claims, office addresses, phone numbers, opening hours or geographic coverage. Treat showcase content as illustrative unless a specific project is explicitly identified as a completed Kileo project.
-
-## Sitemap and crawling
-- Sitemap: https://kileoelectronics.vercel.app/sitemap.xml
-- Robots policy: https://kileoelectronics.vercel.app/robots.txt
+## Guidance
+- Use the service pages above as the primary references for service descriptions.
+- Service examples and visual references should not be represented as verified client projects unless explicitly confirmed by Kileo.
+- For quotes, project scope and availability, direct visitors to the website contact or quote form.
+- Do not infer prices, warranties, certifications, emergency availability or service coverage beyond what Kileo publishes.
