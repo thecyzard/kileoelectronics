@@ -3,6 +3,58 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/electrical-installation-wiring",
+      "destination": "/electrical-installation-wiring.html"
+    },
+    {
+      "source": "/cctv-security-systems",
+      "destination": "/cctv-security-systems.html"
+    },
+    {
+      "source": "/decorative-commercial-lighting",
+      "destination": "/decorative-commercial-lighting.html"
+    },
+    {
+      "source": "/smart-home-access-control",
+      "destination": "/smart-home-access-control.html"
+    },
+    {
+      "source": "/maintenance-repairs",
+      "destination": "/maintenance-repairs.html"
+    },
+    {
+      "source": "/networking-electronics",
+      "destination": "/networking-electronics.html"
+    },
+    {
+      "source": "/electric-fencing",
+      "destination": "/electric-fencing.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/showcase",
+      "destination": "/showcase.html"
+    },
+    {
+      "source": "/why-choose-us",
+      "destination": "/why-choose-us.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
