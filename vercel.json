@@ -1,5 +1,20 @@
 {
+  "redirects": [
+    { "source": "/services/electrical-installation-wiring", "destination": "/electrical-installation-wiring", "permanent": true },
+    { "source": "/services/cctv-security-systems", "destination": "/cctv-security-systems", "permanent": true },
+    { "source": "/services/decorative-commercial-lighting", "destination": "/decorative-commercial-lighting", "permanent": true },
+    { "source": "/services/smart-home-access-control", "destination": "/smart-home-access-control", "permanent": true },
+    { "source": "/services/maintenance-repairs", "destination": "/maintenance-repairs", "permanent": true },
+    { "source": "/services/networking-electronics", "destination": "/networking-electronics", "permanent": true },
+    { "source": "/services/electric-fencing", "destination": "/electric-fencing", "permanent": true }
+  ],
   "rewrites": [
-    { "source": "/services/:path*", "destination": "/index.html" }
+    { "source": "/electrical-installation-wiring", "destination": "/index.html" },
+    { "source": "/cctv-security-systems", "destination": "/index.html" },
+    { "source": "/decorative-commercial-lighting", "destination": "/index.html" },
+    { "source": "/smart-home-access-control", "destination": "/index.html" },
+    { "source": "/maintenance-repairs", "destination": "/index.html" },
+    { "source": "/networking-electronics", "destination": "/index.html" },
+    { "source": "/electric-fencing", "destination": "/index.html" }
   ]
 }
