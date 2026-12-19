@@ -125,10 +125,10 @@ body,.header,.quickgrid,.quick,.service-card,.quote-panel,.faq,.faq-list,.faq-li
 @media(prefers-reduced-motion:reduce){.hero-video{animation:none}.hero{background:#061f38!important}}
 
 /* Contrast pass: keep every interactive control readable in System, Light and Dark themes. */
-:root{--control-bg:var(--field-bg);--control-text:var(--field-text);--control-border:var(--field-border);--dropdown-bg:var(--field-option-bg);--dropdown-text:var(--field-option-text)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--control-bg:var(--field-bg);--control-text:var(--field-text);--control-border:var(--field-border);--dropdown-bg:var(--field-option-bg);--dropdown-text:var(--field-option-text)}}
+:root{--control-bg:#fff;--control-text:#15283b;--control-border:#cbd8e3;--dropdown-bg:#fff;--dropdown-text:#15283b}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--control-bg:#111e2c;--control-text:#f0f5fa;--control-border:#40566b;--dropdown-bg:#111e2c;--dropdown-text:#f0f5fa}}
 :root[data-theme="dark"]{--control-bg:#111e2c;--control-text:#f0f5fa;--control-border:#40566b;--dropdown-bg:#111e2c;--dropdown-text:#f0f5fa}
-:root[data-theme="light"]{--control-bg:var(--field-bg);--control-text:var(--field-text);--control-border:var(--field-border);--dropdown-bg:var(--field-option-bg);--dropdown-text:var(--field-option-text)}
+:root[data-theme="light"]{--control-bg:#fff;--control-text:#15283b;--control-border:#cbd8e3;--dropdown-bg:#fff;--dropdown-text:#15283b}
 .field input,.field select,.field textarea,select,input,textarea{color:var(--control-text)}
 .field input,.field select,.field textarea{background:var(--control-bg);border-color:var(--control-border)}
 select option,optgroup{background:var(--dropdown-bg)!important;color:var(--dropdown-text)!important}
@@ -319,31 +319,6 @@ html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar { width: 
 .form-note[role="status"]{color:#536a7e;}
 </style>
 <style>
-/* Quote panels are white surfaces in both themes; their controls must use the
-   same local contrast tokens rather than inheriting the page-wide dark palette. */
-.quote-panel{
-  --panel-field-bg:#ffffff;
-  --panel-field-text:#15283b;
-  --panel-field-border:#cbd8e3;
-  --panel-field-placeholder:#687d90;
-}
-.quote-panel .field input,
-.quote-panel .field select,
-.quote-panel .field textarea{
-  background-color:var(--panel-field-bg);
-  color:var(--panel-field-text);
-  border-color:var(--panel-field-border);
-  caret-color:var(--orange);
-  -webkit-text-fill-color:var(--panel-field-text);
-  color-scheme:light;
-}
-.quote-panel .field input::placeholder,
-.quote-panel .field textarea::placeholder{
-  color:var(--panel-field-placeholder);
-  -webkit-text-fill-color:var(--panel-field-placeholder);
-  opacity:1;
-}
-
 /* KILEO21: consistent, accessible form-field and native dropdown contrast in every theme. */
 :root{
   --field-bg:#ffffff;
@@ -373,8 +348,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar { width: 
   --field-option-text:#f3f7fb;
 }
 @media(prefers-color-scheme:dark){
-  :root:not([data-theme="light"]):not([data-theme="dark"]),
-  :root[data-theme="system"]{
+  :root:not([data-theme="light"]):not([data-theme="dark"]){
     color-scheme:dark;
     --field-bg:#17283a;
     --field-text:#f3f7fb;
@@ -481,8 +455,7 @@ input[type="checkbox"],input[type="radio"]{accent-color:var(--orange)}
   color-scheme:dark;
 }
 @media(prefers-color-scheme:dark){
-  :root:not([data-theme="light"]):not([data-theme="dark"]),
-  :root[data-theme="system"]{
+  :root:not([data-theme="light"]):not([data-theme="dark"]){
     --kileo-select-bg:#17283a;
     --kileo-select-text:#f3f7fb;
     --kileo-option-bg:#17283a;
@@ -545,6 +518,38 @@ select option:focus,
   -webkit-text-fill-color:#172638!important;
 }
 
+</style>
+<style id="kileo25-service-request-textarea-fix">
+/* KILEO25: the service-request form is cloned into a white quote panel.
+   Keep its editable text dark on the white panel in every site theme. */
+#serviceDetail .service-detail-aside .quote-panel .field input,
+#serviceDetail .service-detail-aside .quote-panel .field select,
+#serviceDetail .service-detail-aside .quote-panel .field textarea,
+#serviceDetail .service-detail-aside .quote-panel .field input:focus,
+#serviceDetail .service-detail-aside .quote-panel .field select:focus,
+#serviceDetail .service-detail-aside .quote-panel .field textarea:focus {
+  background-color: #ffffff !important;
+  color: #15283b !important;
+  -webkit-text-fill-color: #15283b !important;
+  caret-color: #0877c9 !important;
+  border-color: #bdcbd8 !important;
+}
+#serviceDetail .service-detail-aside .quote-panel .field textarea::placeholder,
+#serviceDetail .service-detail-aside .quote-panel .field input::placeholder {
+  color: #687d90 !important;
+  -webkit-text-fill-color: #687d90 !important;
+  opacity: 1 !important;
+}
+#serviceDetail .service-detail-aside .quote-panel .field textarea::selection,
+#serviceDetail .service-detail-aside .quote-panel .field input::selection {
+  background: #ff8a24 !important;
+  color: #15283b !important;
+  -webkit-text-fill-color: #15283b !important;
+}
+#serviceDetail .service-detail-aside .quote-panel .field textarea:focus-visible {
+  outline: 2px solid #0877c9 !important;
+  outline-offset: 2px !important;
+}
 </style>
 </head>
 <body>
