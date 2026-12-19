@@ -650,13 +650,17 @@ window.KILEO_setupAppointmentValidation=(form,note)=>{
   const get=k=>parts.find(p=>p.type===k)?.value||'';
   return {date:get('year')+'-'+get('month')+'-'+get('day'),time:get('hour')+':'+get('minute')};
  };
+ // Set the date boundary only when the validator is initialised or the date changes.
+ // Do not rewrite native date/time constraints on every keystroke: Chrome's segmented
+ // date/time editor can reset the user's in-progress entry when these attributes change.
  const updateLimits=()=>{
   const now=nowInTanzania();
-  dateField.min=now.date;
-  timeField.min=dateField.value===now.date?now.time:'00:00';
+  if(dateField.min!==now.date) dateField.min=now.date;
+  // Time is validated after a complete value is entered; a moving min value
+  // interferes with manual entry in native segmented time controls.
+  if(timeField.hasAttribute('min')) timeField.removeAttribute('min');
  };
  const validate=()=>{
-  updateLimits();
   const now=nowInTanzania(),date=String(dateField.value||''),time=String(timeField.value||'');
   dateField.setCustomValidity('');timeField.setCustomValidity('');
   if(date&&!/^\d{4}-\d{2}-\d{2}$/.test(date)){
