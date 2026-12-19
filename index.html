@@ -293,7 +293,7 @@ window.KILEO_getSupabaseClient=window.KILEO_getSupabaseClient||(()=>{
  return async()=>{
   const cfg=window.KILEO_CMS_CONFIG||{};
   if(!cfg.supabaseUrl||!cfg.supabaseAnonKey)throw new Error('Supabase URL and publishable/anon key are not configured.');
-  if(!clientPromise)clientPromise=import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm').then(({createClient})=>createClient(cfg.supabaseUrl,cfg.supabaseAnonKey));
+  if(!clientPromise)clientPromise=import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm').then(({createClient})=>createClient(cfg.supabaseUrl,cfg.supabaseAnonKey,{global:{headers:{apikey:cfg.supabaseAnonKey}}}));
   try{return await clientPromise}catch(error){clientPromise=null;throw error}
  };
 })();
