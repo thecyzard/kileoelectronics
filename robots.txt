@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /muddycontrol255
-
 Sitemap: https://kileoelectronics.vercel.app/sitemap.xml
