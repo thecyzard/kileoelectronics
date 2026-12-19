@@ -1,17 +1,133 @@
 {
+  "version": 2,
+  "trailingSlash": false,
   "rewrites": [
-    { "source": "/about", "destination": "/index.html" },
-    { "source": "/services", "destination": "/index.html" },
-    { "source": "/why-choose-us", "destination": "/index.html" },
-    { "source": "/showcase", "destination": "/index.html" },
-    { "source": "/faq", "destination": "/index.html" },
-    { "source": "/contact", "destination": "/index.html" },
-    { "source": "/electrical-installation-wiring", "destination": "/index.html" },
-    { "source": "/cctv-security-systems", "destination": "/index.html" },
-    { "source": "/decorative-commercial-lighting", "destination": "/index.html" },
-    { "source": "/smart-home-access-control", "destination": "/index.html" },
-    { "source": "/electric-fencing", "destination": "/index.html" },
-    { "source": "/maintenance-repairs", "destination": "/index.html" },
-    { "source": "/networking-electronics", "destination": "/index.html" }
+    {
+      "source": "/electrical-installation-wiring",
+      "destination": "/seo-pages/electrical-installation-wiring.html"
+    },
+    {
+      "source": "/cctv-security-systems",
+      "destination": "/seo-pages/cctv-security-systems.html"
+    },
+    {
+      "source": "/decorative-commercial-lighting",
+      "destination": "/seo-pages/decorative-commercial-lighting.html"
+    },
+    {
+      "source": "/smart-home-access-control",
+      "destination": "/seo-pages/smart-home-access-control.html"
+    },
+    {
+      "source": "/maintenance-repairs",
+      "destination": "/seo-pages/maintenance-repairs.html"
+    },
+    {
+      "source": "/networking-electronics",
+      "destination": "/seo-pages/networking-electronics.html"
+    },
+    {
+      "source": "/electric-fencing",
+      "destination": "/seo-pages/electric-fencing.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/seo-pages/about.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/seo-pages/services.html"
+    },
+    {
+      "source": "/why-choose-us",
+      "destination": "/seo-pages/why-choose-us.html"
+    },
+    {
+      "source": "/showcase",
+      "destination": "/seo-pages/showcase.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/seo-pages/faq.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/seo-pages/contact.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/kileo-favicon.svg",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/services/electrical-installation-wiring",
+      "destination": "/electrical-installation-wiring",
+      "permanent": true
+    },
+    {
+      "source": "/services/cctv-security-systems",
+      "destination": "/cctv-security-systems",
+      "permanent": true
+    },
+    {
+      "source": "/services/decorative-commercial-lighting",
+      "destination": "/decorative-commercial-lighting",
+      "permanent": true
+    },
+    {
+      "source": "/services/smart-home-access-control",
+      "destination": "/smart-home-access-control",
+      "permanent": true
+    },
+    {
+      "source": "/services/maintenance-repairs",
+      "destination": "/maintenance-repairs",
+      "permanent": true
+    },
+    {
+      "source": "/services/networking-electronics",
+      "destination": "/networking-electronics",
+      "permanent": true
+    },
+    {
+      "source": "/services/electric-fencing",
+      "destination": "/electric-fencing",
+      "permanent": true
+    }
   ]
 }
