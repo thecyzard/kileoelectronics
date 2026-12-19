@@ -1,17 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kileoelectronics.vercel.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/services</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/why-choose-us</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/showcase</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/faq</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/electrical-installation-wiring</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/cctv-security-systems</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/decorative-commercial-lighting</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/smart-home-access-control</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/maintenance-repairs</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/networking-electronics</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://kileoelectronics.vercel.app/electric-fencing</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://kileoelectronics.vercel.app/</loc></url>
+  <url><loc>https://kileoelectronics.vercel.app/electrical-installation-wiring</loc></url>
+  <url><loc>https://kileoelectronics.vercel.app/cctv-security-systems</loc></url>
+  <url><loc>https://kileoelectronics.vercel.app/decorative-commercial-lighting</loc></url>
+  <url><loc>https://kileoelectronics.vercel.app/smart-home-access-control</loc></url>
+  <url><loc>https://kileoelectronics.vercel.app/maintenance-repairs</loc></url>
+  <url><loc>https://kileoelectronics.vercel.app/networking-electronics</loc></url>
+  <url><loc>https://kileoelectronics.vercel.app/electric-fencing</loc></url>
 </urlset>
