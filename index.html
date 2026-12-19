@@ -1000,7 +1000,7 @@ async function persistExistingMediaChange(mutator){
  const {data:{user},error:userError}=await client.auth.getUser();if(userError)throw userError;if(!user)throw Error('Please sign in again before changing website media.');
  const update={published_content:published,published_at:new Date().toISOString(),published_by:user.id};
  if(data?.draft_content&&Object.keys(data.draft_content).length){const draft=clone(data.draft_content);draft.mediaOverrides=clone(published.mediaOverrides);draft.hiddenMedia=clone(published.hiddenMedia);update.draft_content=draft;update.updated_at=new Date().toISOString();update.updated_by=user.id;}
- const {error:saveError}=await client.from('site_content').upsert({id:1,...update});if(saveError)throw saveError;
+ const {data:savedRow,error:saveError}=await client.from('site_content').update(update).eq('id',1).select('id').single();if(saveError)throw saveError;if(!savedRow)throw Error('The website content record was not updated. Please refresh and try again.');
  liveContent=published;applyContent(published);
  try{const current=parseEditor();current.mediaOverrides=clone(published.mediaOverrides);current.hiddenMedia=clone(published.hiddenMedia);area.value=JSON.stringify(current,null,2)}catch{}
  return published;
