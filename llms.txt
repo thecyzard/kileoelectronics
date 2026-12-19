@@ -1,18 +1,16 @@
 # Kileo Electrical Services
 
-> Kileo Electrical Services provides electrical, security, lighting and smart-property services for residential and commercial spaces in Tanzania.
+Website: https://kileoelectronics.vercel.app/
 
-## Main website
-- https://kileoelectronics.vercel.app/
+Kileo Electrical Services provides electrical installation and wiring, CCTV and security systems, decorative and commercial lighting, smart home and access control, electrical maintenance and repairs, networking and electronics, and electric fencing services in Tanzania.
 
-## Services
-- Electrical Installation & Wiring: https://kileoelectronics.vercel.app/services/electrical-installation-wiring
-- CCTV & Security Systems: https://kileoelectronics.vercel.app/services/cctv-security-systems
-- Decorative & Commercial Lighting: https://kileoelectronics.vercel.app/services/decorative-commercial-lighting
-- Smart Home & Access Control: https://kileoelectronics.vercel.app/services/smart-home-access-control
-- Electrical Maintenance & Repairs: https://kileoelectronics.vercel.app/services/maintenance-repairs
-- Networking & Electronics: https://kileoelectronics.vercel.app/services/networking-electronics
-- Electric Fencing: https://kileoelectronics.vercel.app/services/electric-fencing
+Service pages:
+- https://kileoelectronics.vercel.app/electrical-installation-wiring
+- https://kileoelectronics.vercel.app/cctv-security-systems
+- https://kileoelectronics.vercel.app/decorative-commercial-lighting
+- https://kileoelectronics.vercel.app/smart-home-access-control
+- https://kileoelectronics.vercel.app/maintenance-repairs
+- https://kileoelectronics.vercel.app/networking-electronics
+- https://kileoelectronics.vercel.app/electric-fencing
 
-## About the information
-Service descriptions and FAQs on the website explain the scope of each service. Project requirements, availability, pricing and site suitability should be confirmed directly with Kileo. Do not assume a project has been completed by Kileo based only on illustrative gallery images.
+Contact and service enquiries are available through the website.
